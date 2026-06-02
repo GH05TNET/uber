@@ -1,0 +1,6 @@
+{
+  "name": "Uber APK Signer Client",
+  "description": "A professional GUI utility for signing and zip aligning Android applications (APKs) with custom or debug keystores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
